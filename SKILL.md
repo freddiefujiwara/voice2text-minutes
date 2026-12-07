@@ -30,12 +30,21 @@ Process a folder of recordings end to end, one file at a time. Each recording be
 
 ### 4. Write the minutes
 
+Write organized minutes, not a cleaned-up transcript. A transcript with punctuation added is a failure: the reader should grasp the whole session from the headings alone, then find any detail under them.
+
 - Plain text, in the language the user asked for. If the speech is in another language, render it into the requested language without changing the meaning.
-- Omit nothing substantive: decisions, action items, names, dates, numbers, amounts, corrections, questions, and homework or next steps all belong in the minutes.
+- Structure every file the same way:
+  1. Title line naming the session by its content (for example `議事録：<topic>`), not by the recording file name.
+  2. `【議題概要】` — a short paragraph (2–4 sentences) saying what was presented or discussed, by whom, and what the main conclusions or targets were.
+  3. One section per topic, goal, or speaker, headed with ` * <section title>`. Use `■ <subheading>` inside a section when it has distinct parts (for example current state, targets, actions).
+  4. Short bullet lines (`・…`) under each heading, one point per line. Put numbers, targets, and deadlines in the bullet that states them, keeping the original figures and units.
+  5. End with decisions, action items, or next steps when the recording contains them, under their own heading.
+- Reorganize by topic, not by speaking order. Merge the same point made twice, drop filler, false starts, and repeated phrasing, and paraphrase into clear written sentences. Keep the speaker's meaning and emphasis; do not keep their sentence structure.
+- Omit nothing substantive: decisions, action items, names, dates, numbers, amounts, corrections, questions, and homework or next steps all belong in the minutes. Reorganizing is not summarizing away: every distinct fact, figure, and commitment must survive, even when the prose around it is rewritten.
 - Repeated practice (for example language-lesson drills) can be grouped as repeated practice, but every distinct word, expression, correction, and example must be kept.
-- Write in clear, readable sentences. Group by topic or speaker turn, in the order things were said.
 - Mark uncertainty explicitly, with an approximate timestamp: unclear name, unclear section name, inaudible passage. Never present a guessed name or title as fact; if context suggests a reading, say so.
 - Do not add greetings, signatures, or commentary that was not in the recording.
+- Before saving, reread the draft as a reader: if any paragraph still reads like spoken words in sequence, rewrite it into headings and bullets.
 
 ### 5. Save back and verify
 

@@ -1,38 +1,38 @@
 # voice2text-minutes
 
-これは、AIへの手順書です。
+This is a set of steps for an AI.
 
-音声が入ったフォルダをAIに渡します。
-AIは、音声を1つずつ聞きます。
-そして、話の内容を文章にします。
-文章は、同じフォルダに残します。
+You give the AI a folder with voice files.
+The AI listens to the files, one by one.
+It writes down what people said.
+It saves the text in the same folder.
 
-## できること
+## What it does
 
-1. フォルダの中の音声を、全部数えます。
-2. 音声ごとに、話している言葉を確かめます。日本語、英語、中国語が混ざっていても大丈夫です。
-3. 音声を文章にします。
-4. 大事なことを落とさずに、読みやすい文章にします。決まったこと、やること、名前、日付、数字も入れます。話した順番のまま書き写すのではなく、最初に全体のまとめを書き、次に見出しごとに分けて、短い文で並べます。
-5. 聞き取れない所は、「聞き取り不明」と書きます。分からない名前を、勝手に決めることはしません。
-6. 文章を、音声と同じフォルダに残します。
-7. 頼まれた時だけ、終わった音声を消します。文章を残せたことを確かめてから消します。
-8. 頼まれた時だけ、終わった文章をメールで送ります。全部終わるまで待ちません。1つ終わったら、1つ送ります。
+1. It counts all the voice files in the folder.
+2. It checks the language of each file. Japanese, English, and Chinese can be mixed.
+3. It turns the voice into text.
+4. It writes clear, easy text. It does not drop important things. It keeps decisions, tasks, names, dates, and numbers. It does not copy the talk word by word. It starts with a short summary. Then it groups the talk by topic, with short lines.
+5. If it cannot hear a part, it writes "unclear". It does not guess a name.
+6. It saves the text in the same folder as the voice files.
+7. Only if you ask, it deletes a voice file after the text is saved. It checks the text first.
+8. Only if you ask, it sends the text by email. It does not wait for all files. When one is done, it sends that one.
 
-## 使い方
+## How to use
 
-`SKILL.md` を、AIのスキルの置き場所に入れてください。
+Put `SKILL.md` in the place where your AI keeps its skills.
 
-次に、音声が入ったフォルダをAIに教えてください。
-そして、こう頼んでください。
+Then tell the AI which folder has the voice files.
+Ask like this:
 
-「このフォルダの音声を全部、読みやすい日本語の文章にして、同じフォルダに残してください」
+"Turn all the voice files in this folder into clear, easy text. Save the text in the same folder."
 
-## 必要なもの
+## What you need
 
-- 音声を文章にする道具
-- 音声が入ったフォルダを開く方法
-- メールで送る時は、メールを使う方法
+- A tool that turns voice into text
+- A way to open the folder with the voice files
+- A way to send email, if you want the text by email
 
-## ライセンス
+## License
 
 MIT
